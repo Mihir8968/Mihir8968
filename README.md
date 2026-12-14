@@ -1,8 +1,8 @@
-# Hey, I'm Mihir Anand 👋
+<!-- ANIMATED HERO BANNER -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineer+in+the+making;Backend+Development+Enthusiast;BITS+Pilani+Dual+Degree+Student;Building+things+that+scale." alt="Typing SVG" />
+<img src="https://raw.githubusercontent.com/Mihir8968/Mihir8968/main/assets/mihir-github-profile-banner.gif" width="100%" alt="Mihir Anand - Developer Profile" />
 
 <br/>
 
@@ -79,7 +79,7 @@ public class Mihir {
 
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mihir8968&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
 <img width="90%" src="https://streak-stats.demolab.com?user=Mihir8968&theme=tokyonight&hide_border=true" />
 
@@ -91,7 +91,7 @@ public class Mihir {
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Mihir8968/Mihir8968/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+<img src="https://raw.githubusercontent.com/Mihir8968/Mihir8968/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
 
 </div>
 
@@ -117,6 +117,8 @@ public class Mihir {
 <br/><br/>
 
 *“First, solve the problem. Then, write the code.”*
+
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" />
 
