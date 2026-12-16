@@ -1,10 +1,15 @@
-<!-- ANIMATED HERO BANNER -->
+# Hey, I'm Mihir Anand 👋
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Mihir8968/Mihir8968/main/assets/mihir-github-profile-banner.gif" width="100%" alt="Mihir Anand - Developer Profile" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineer+in+the+making;Backend+Development+Enthusiast;BITS+Pilani+Dual+Degree+Student;Building+things+that+scale." alt="Typing SVG" />
 
 <br/>
+
+[![GitHub followers](https://img.shields.io/github/followers/Mihir8968?style=for-the-badge&logo=github&color=181717)](https://github.com/Mihir8968)
+[![Profile Views](https://komarev.com/ghpvc/?username=Mihir8968&style=for-the-badge&color=blue)](https://github.com/Mihir8968)
+
+</div>
 
 [![GitHub followers](https://img.shields.io/github/followers/Mihir8968?style=for-the-badge&logo=github&color=181717)](https://github.com/Mihir8968)
 [![Profile Views](https://komarev.com/ghpvc/?username=Mihir8968&style=for-the-badge&color=blue)](https://github.com/Mihir8968)
